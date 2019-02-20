@@ -38,3 +38,18 @@ The best Concept is:Design 1
 ||User friendly|||
 ||Portability|||
 ||Cost efficient|||
+|2|Polishing|||
+||Safety|||
+||User friendly|||
+||Portability|||
+||Cost efficient|||
+|3|Polishing|||
+||Safety|||
+||User friendly|||
+||Portability|||
+||Cost efficient|||
+|4|Polishing|||
+||Safety|||
+||User friendly|||
+||Portability|||
+||Cost efficient|||
