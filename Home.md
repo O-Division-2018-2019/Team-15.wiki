@@ -27,3 +27,14 @@ PRODUCT ARCHITECTURE
 |+Score||Datum| | | |
 |-Score||Datum| | | |
 
+The best Concept is:Design 1
+
+## Justifications
+
+|Design Idea No.|Objectives|Score given|Justifications|
+|---------------|----------|-----------|--------------|
+|1|Polishing|||
+||Safety|||
+||User friendly|||
+||Portability|||
+||Cost efficient|||
