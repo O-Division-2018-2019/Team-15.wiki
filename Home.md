@@ -1,27 +1,29 @@
 PRODUCT ARCHITECTURE
 ## Prioritized objectives
-1. Safety
-1. Ease of use
-1. Portability
-1. Use of standard parts
-1. Cost
+1. 1.Polishing
+1. 1. Safety
+1. 1. User friendly
+1. 1. Portability
+
 
 ## Assign weightage for the stated  Objectives
 |Objectives|Weightage|
 |----------|---------|
-|Safety|6|
-|Ease of use| |
-|Portability| |
-|Use of standard Parts| |
-|Cost| |
+|Polishing|9|
+|Safety|5|
+|User friendly|5|
+|Portability|3|
+|Cost efficient|7|
 
 ## PUGH Chart
 
-|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|
-|----------|---------|-------------|-------------|-------------|
-|Polishing| | | | |
-|Safety| | | | |
-|User friendly| | | | |
-|Portability| | | | |
-|+Score| | | | |
+|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|----------|---------|-------------|-------------|-------------|-------------|
+|Polishing|9|Datum| | | |
+|Safety|5|Datum| | | |
+|User friendly|5|Datum| | | |
+|Portability|3|Datum| | | |
+|cost efficient|7|Datum| | | |
+|+Score||Datum| | | |
+|-Score||Datum| | | |
 
