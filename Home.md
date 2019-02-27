@@ -2,8 +2,8 @@ PRODUCT ARCHITECTURE
 ## Prioritized objectives
 1. Polishing
 1. Cleaning
-1. User friendly
-1. Portability
+1. Ease of use
+1. Time duration
 1. Cost efficient
 
 
