@@ -1,4 +1,4 @@
-![](file:///C:/Users/user/Desktop/IMG_20190227_204738693.jpg)  
+[](file:///C:/Users/user/Desktop/IMG_20190227_204738693.jpg)  
 P![](file:///C:/Users/user/Desktop/IMG-20190227-WA0006.jpg)RODUCT ARCHITECTURE
 ## Prioritized objectives
 1. Polishing
