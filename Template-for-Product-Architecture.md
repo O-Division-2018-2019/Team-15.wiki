@@ -23,4 +23,24 @@ Interaction details:
 Explanation:
 When the shoe is kept on the machine the machine should sense the shoe and give indication so there is data interaction between sub system 1 and 2.
 After sensing the shoe must be transferred to cleaning part so there is material interaction.
-After cleaning the shoe must be transmitted to 
+After cleaning the shoe must be transmitted to polishing part there is no spatial interaction.
+
+# Sub system 2
+| |Sub System 1|Sub System 3|
+|--|-----------|------------|
+|Energy Interaction|  |  |
+|Data Interaction|  | |
+|Material Interaction|  |  |
+|Spatial Interaction|  | |
+
+Explanation:The machine starts cleaning and completes cleaning by giving an indication,hence there is data interaction.The shoe has to be transferred from cleaning part to polishing part so there is material interaction between sub system 2 and sub system 3.To clean and polish, the motors have to run so there is spatial interaction in between sub system 2 and sub system 3.
+
+# Sub system 3
+| |Sub System 1|Sub System 2|
+|--|-----------|------------|
+|Energy Interaction|  |  |
+|Data Interaction|  | |
+|Material Interaction|  |  |
+|Spatial Interaction|  | |
+
+Explanation:
