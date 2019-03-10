@@ -1,3 +1,7 @@
+## Glass Box Representation.
+
+
+![](![](![screenshot 6](https://user-images.githubusercontent.com/47131506/52909857-babd9700-32b4-11e9-8f7d-4d94ee4b253c.png))!)
 # Identified Sub System list:
 |SI.No|Sub System name|
 |-----|---------------|
@@ -38,10 +42,10 @@ Explanation:The machine starts cleaning and completes cleaning by giving an indi
 # Sub system 3
 | |Sub System 1|Sub System 2|
 |--|-----------|------------|
-|Energy Interaction|  |  |
-|Data Interaction|  | |
-|Material Interaction|  |  |
-|Spatial Interaction|  | |
+|Energy Interaction|NO|NO|
+|Data Interaction|YES|YES|
+|Material Interaction|YES|YES|
+|Spatial Interaction|NO|YES|
 
 Explanation:
 
