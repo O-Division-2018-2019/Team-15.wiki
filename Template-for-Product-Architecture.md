@@ -44,3 +44,5 @@ Explanation:The machine starts cleaning and completes cleaning by giving an indi
 |Spatial Interaction|  | |
 
 Explanation:
+
+The shoe has to be moved from cleaning part to polishing part so there is material interaction between sub system 2 and sub system 3.To polish the shoe, the brushes have to run,the brushes are connected to motors.So there is spatial interaction.After polishing the machine has to give indication so there is data interaction.
