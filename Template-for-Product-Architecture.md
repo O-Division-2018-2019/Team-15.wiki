@@ -19,3 +19,8 @@ Interaction details:
 |Data Interaction|  | |
 |Material Interaction|  |  |
 |Spatial Interaction|  | |
+
+Explanation:
+When the shoe is kept on the machine the machine should sense the shoe and give indication so there is data interaction between sub system 1 and 2.
+After sensing the shoe must be transferred to cleaning part so there is material interaction.
+After cleaning the shoe must be transmitted to 
