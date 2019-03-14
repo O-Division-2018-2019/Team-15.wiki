@@ -1,4 +1,4 @@
-[](file:///C:/Users/user/Desktop/IMG_20190227_204738693.jpg)  
+![](![Screenshot (22)](https://user-images.githubusercontent.com/47131506/54329430-a2ccff00-4637-11e9-9992-135e8c45aa14.png))[](file:///C:/Users/user/Desktop/IMG_20190227_204738693.jpg)  
 P![](file:///C:/Users/user/Desktop/IMG-20190227-WA0006.jpg)RODUCT ARCHITECTURE
 ## Prioritized objectives
 1. Polishing
