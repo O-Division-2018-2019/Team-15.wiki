@@ -1,5 +1,5 @@
-![](![IMG_20190311_211411](https://user-images.githubusercontent.com/47131506/54329259-fe4abd00-4636-11e9-828a-989d8e401a04.jpg))![](![IMG_20190311_211411](https://user-images.githubusercontent.com/47131506/54329259-fe4abd00-4636-11e9-828a-989d8e401a04.jpg))![](![IMG_20190311_211411](https://user-images.githubusercontent.com/47131506/54329259-fe4abd00-4636-11e9-828a-989d8e401a04.jpg))![](![Screenshot (22)](https://user-images.githubusercontent.com/47131506/54329430-a2ccff00-4637-11e9-9992-135e8c45aa14.png))[](file:///C:/Users/user/Desktop/IMG_20190227_204738693.jpg)  
-P![](file:///C:/Users/user/Desktop/IMG-20190227-WA0006.jpg)RODUCT ARCHITECTURE
+
+PRODUCT ARCHITECTURE
 ## Prioritized objectives
 1. Polishing
 1. Cleaning
