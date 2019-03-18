@@ -5,9 +5,9 @@
 # Identified Sub System list:
 |SI.No|Sub System name|
 |-----|---------------|
-|1|Sense the shoes|
-|2|Cleaning|
-|3|Polishing|
+|1|Sensing unit|
+|2|Cleaning unit |
+|3|Polishing unit|
 
 Interaction details:
 1.  Material Interaction:Solids,Liquids and gases that flow from one sub system to next.
