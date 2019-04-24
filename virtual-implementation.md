@@ -3,13 +3,19 @@
 
 ![](![IMG_20190311_211411](https://user-images.githubusercontent.com/47131506/56667840-2a446e00-66cc-11e9-825f-32dd794c58bf.jpg))![](![IMG_20190311_211411](https://user-images.githubusercontent.com/47131506/54329259-fe4abd00-4636-11e9-828a-989d8e401a04.jpg))
 
-### CIRCUIT DIAGRAM
+![](![IMG_20190311_211411](https://user-images.githubusercontent.com/47131506/54329259-fe4abd00-4636-11e9-828a-989d8e401a04.jpg))![](![IMG_20190311_211411](https://user-images.githubusercontent.com/47131506/54329259-fe4abd00-4636-11e9-828a-989d8e401a04.jpg))
 
-![](![IMG_20190311_211411](https://user-images.githubusercontent.com/47131506/54329259-fe4abd00-4636-11e9-828a-989d8e401a04.jpg))![](![IMG_20190311_211411](https://user-images.githubusercontent.com/47131506/54329259-fe4abd00-4636-11e9-828a-989d8e401a04.jpg))![](![Screenshot (22)](https://user-images.githubusercontent.com/47131506/54329430-a2ccff00-4637-11e9-9992-135e8c45aa14.png))![](![Screenshot (19)](https://user-images.githubusercontent.com/47131506/54329211-ba57b800-4636-11e9-81ca-1c8a7c157764.png))![](!
+![](![Screenshot (22)](https://user-images.githubusercontent.com/47131506/54329430-a2ccff00-4637-11e9-9992-135e8c45aa14.png))
+
+### CIRCUIT DIAGRAM
+![](![Screenshot (19)](https://user-images.githubusercontent.com/47131506/54329211-ba57b800-4636-11e9-81ca-1c8a7c157764.png))
+
+### 3D DIAGRAM
+![](!
 ![Screenshot (25)](https://user-images.githubusercontent.com/47131506/54333325-1414ae00-4648-11e9-887b-511de58483d7.png)
 
 
-
+### BILL OF MATERIALS
 !(![IMG_20190311_211411](https://user-images.githubusercontent.com/47131506/56667840-2a446e00-66cc-11e9-825f-32dd794c58bf.jpg)
 
 
