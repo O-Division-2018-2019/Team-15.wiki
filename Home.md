@@ -1,5 +1,8 @@
 
 PRODUCT ARCHITECTURE
+
+![](![Screenshot (40)](https://user-images.githubusercontent.com/47131506/56896683-0c02b780-6aaa-11e9-8a93-7669a55de4dd.png))
+
 ## Prioritized objectives
 1. Polishing
 1. Cleaning
