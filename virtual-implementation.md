@@ -17,6 +17,10 @@ sub system 2:
 ![](![Screenshot (19)](https://user-images.githubusercontent.com/47131506/54329211-ba57b800-4636-11e9-81ca-1c8a7c157764.png))
 
 ### 3D DIAGRAM
+
+sub system 1:
+
+
 ![](!
 ![Screenshot (25)](https://user-images.githubusercontent.com/47131506/54333325-1414ae00-4648-11e9-887b-511de58483d7.png)
 
