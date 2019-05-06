@@ -11,6 +11,8 @@
 sub system 1:
 ![](![Screenshot (43)](https://user-images.githubusercontent.com/47131506/57243218-2fea6e00-7053-11e9-9d6c-ee37f2fc709e.png))
 
+sub system 2:
+![](![Screenshot (42)](https://user-images.githubusercontent.com/47131506/57243427-bbfc9580-7053-11e9-9517-35ba96792cfd.png))
 
 ![](![Screenshot (19)](https://user-images.githubusercontent.com/47131506/54329211-ba57b800-4636-11e9-81ca-1c8a7c157764.png))
 
