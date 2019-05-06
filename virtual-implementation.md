@@ -8,6 +8,10 @@
 ![](![Screenshot (22)](https://user-images.githubusercontent.com/47131506/54329430-a2ccff00-4637-11e9-9992-135e8c45aa14.png))
 
 ### CIRCUIT DIAGRAM
+
+
+
+
 ![](![Screenshot (19)](https://user-images.githubusercontent.com/47131506/54329211-ba57b800-4636-11e9-81ca-1c8a7c157764.png))
 
 ### 3D DIAGRAM
