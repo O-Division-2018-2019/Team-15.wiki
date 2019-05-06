@@ -19,6 +19,7 @@ sub system 2:
 ### 3D DIAGRAM
 
 sub system 1:
+![](![brush1](https://user-images.githubusercontent.com/47131506/57244116-56a9a400-7055-11e9-9ad5-e130f164c17a.png))
 
 
 ![](!
