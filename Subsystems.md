@@ -6,4 +6,4 @@ Bill of materials
 
 Flow chart of subsystem 1
 
-![](![brush](https://user-images.githubusercontent.com/47131036/57268779-c2662e00-70a2-11e9-810a-a14976257ab9.png))
+![](![brush](https://user-images.githubusercontent.com/47131036/57268940-4b7d6500-70a3-11e9-9493-78331fc43bae.png))
