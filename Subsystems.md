@@ -30,3 +30,4 @@ Flow chart of subsystem 2
 
 **Subsystem 3**
 
+Bill of materials
