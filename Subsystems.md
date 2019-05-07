@@ -7,3 +7,7 @@ Bill of materials
 Flow chart of subsystem 1
 
 ![](![brush](https://user-images.githubusercontent.com/47131036/57268940-4b7d6500-70a3-11e9-9493-78331fc43bae.png))
+
+
+circuit diagram
+
