@@ -11,3 +11,4 @@ Flow chart of subsystem 1
 
 circuit diagram
 
+![](![](![Screenshot (42)](https://user-images.githubusercontent.com/47131506/57243427-bbfc9580-7053-11e9-9517-35ba96792cfd.png)))
