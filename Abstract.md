@@ -1,1 +1,4 @@
-we are designed a automatic shoe polishing machine of compact size,
+
+ We Designed a automatic shoe polishing machine of compact size The machine should be cost efficient and enable hand free operation . It must take less than 5 minutes to polish a pair of shoes,weight of the machine should be less than 4 kg and height of the machine should be less than 2 feet .The machine must gives an indication after shoe polishing .The shoe must be cleaned before polishing and it has got black colour of wax.
+
+In our design we used three DC motors .First dc motor is for cleaning ,second DC motor is used for polishing.These two DC motors are running simultaneously at this time polishing brushes take the wax and rotates while rotating it polishes the shoe.For each DC motor we are attached two brushes so for two DC motors there are four brushes attached.These four brushes cleans and polishes the sides of the shoe.The third DC motor is situated little below ,we attached a shiner to this motor ,this shiner polishes the top portion of the shoe.
