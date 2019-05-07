@@ -18,3 +18,7 @@
 
 
 ![](![Screenshot (9)](https://user-images.githubusercontent.com/47131036/57269481-3c97b200-70a5-11e9-8b3e-0722e005640c.png))
+
+
+Flow chart of subsystem 2
+![](![Screenshot (7)](https://user-images.githubusercontent.com/47131036/57269600-b29c1900-70a5-11e9-8e01-ac39ef1cdcee.png))
