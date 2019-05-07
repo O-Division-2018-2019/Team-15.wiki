@@ -16,4 +16,5 @@
 # Subsytem 2
 **Bill of materials**
 
-![](![subsystem 2](https://user-images.githubusercontent.com/47131036/57269406-f3dff900-70a4-11e9-9fb9-341e35c61657.png))
+
+![](![Screenshot (9)](https://user-images.githubusercontent.com/47131036/57269481-3c97b200-70a5-11e9-8b3e-0722e005640c.png))
