@@ -1,0 +1,1 @@
+we are designed a automatic shoe polishing machine of compact size,
