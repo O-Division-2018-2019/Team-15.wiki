@@ -31,3 +31,5 @@ Flow chart of subsystem 2
 **Subsystem 3**
 
 Bill of materials
+
+![](![Screenshot (12)](https://user-images.githubusercontent.com/47131036/57269880-d318a300-70a6-11e9-87c3-2f1656448bff.png))
